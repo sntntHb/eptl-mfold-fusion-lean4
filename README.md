@@ -1,6 +1,10 @@
 # Iterated Binary Fusion Equals Direct $`m`$-Fold Fusion in the Enlarged Periodic Temperley–Lieb Algebra (`ORB-PHYS-71`)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24711430.svg)](https://doi.org/10.5281/zenodo.24711430)
 [![Unsolved Science PR #3366](https://img.shields.io/badge/unsolved--science-PR%20%233366-blue)](https://github.com/Okidoki9903/unsolved-science/pull/3366)
+
+- **Zenodo Archive (v1.0.0):** [https://doi.org/10.5281/zenodo.24711430](https://doi.org/10.5281/zenodo.24711430) ([Record 24711430](https://zenodo.org/records/24711430))
+- **Concept DOI (all versions):** [https://doi.org/10.5281/zenodo.24711429](https://doi.org/10.5281/zenodo.24711429)
 
 A **self-contained pure Lean 4 (`v4.36.0`) core formalization** and standalone mathematical paper resolving **ORB-PHYS-71** inside OpenProblemBench (`ARXC-30110`, [`arXiv:2610.11118v1`](https://arxiv.org/abs/2610.11118v1)): proving affirmatively in full generality the conjecture of Y. Ikhlef and A. Morin-Duchesne ([`arXiv:2509.11756`](https://arxiv.org/abs/2509.11756) / *SciPost Phys. Core* 9, 053 (2026), Section 5) on iterated binary vs. direct $`m`$-fold fusion for families of modules over $`\mathcal{E}PTL_N(\beta)`$.
 
