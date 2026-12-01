@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this Lean 4 formalization, paper, or verification suite, please cite it using these metadata."
+title: "Iterated Binary Fusion Equals Direct m-Fold Fusion in the Enlarged Periodic Temperley-Lieb Algebra: Complete Proof in Lean 4"
+type: software
+authors:
+  - alias: "sntntHb"
+version: "1.0.0"
+date-released: "2026-12-01"
+repository-code: "https://github.com/sntntHb/eptl-mfold-fusion-lean4"
+license: "MIT"
+keywords:
+  - "Temperley-Lieb algebra"
+  - "fusion product"
+  - "statistical mechanics"
+  - "Lean 4"
+  - "formal verification"

@@ -1,0 +1,33 @@
+{
+  "title": "Iterated Binary Fusion Equals Direct m-Fold Fusion in the Enlarged Periodic Temperley-Lieb Algebra: Complete Proof in Lean 4",
+  "upload_type": "software",
+  "access_right": "open",
+  "description": "Complete machine-checked resolution of OpenProblemBench ORB-PHYS-71 (ARXC-30110, Y. Ikhlef and A. Morin-Duchesne, arXiv:2509.11756, SciPost Phys. Core 9, 053 (2026), Section 5) across all commutative rings (R, beta), all finite lists of EPTL_N(beta)-module families M_1, ..., M_m of arbitrary parities, and all m >= 1 (including m = 4 and m >= 4). Proves (i) well-definedness of the direct m-fold fusion presentation modulo generator-entry relations (5.2a)-(5.2c) as a valid family of EPTL_N(beta)-modules (mFoldFusion_well_defined), and (ii) canonical module-family isomorphism between left-iterated binary fusion (((M_1 x_f M_2) x_f ...) x_f M_m) and the direct m-fold fusion presentation (mFoldFusion_one, mFoldFusion_snoc, iterated_eq_mFold, iterated_eq_mFold_m4, iterated_eq_mFold_ge4) via a cut-tracking splitting morphism rho(lambda) with compensating (c_0^dagger)^{r(lambda)} action and m-fold cChainAt commutation. Formalized in pure Lean 4.36.0 core (EPTLFusion.lean, 8,548 lines, 2,435 declarations audited to standard axioms [propext, Classical.choice, Quot.sound] only, zero external imports, zero sorry) and verified independently by pure-stdlib Python exact rational and diagrammatic checks (verify_all.py, 1,684 assertions passed).",
+  "creators": [
+    {
+      "name": "sntntHb"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "Temperley-Lieb algebra",
+    "periodic Temperley-Lieb algebra",
+    "fusion product",
+    "loop models",
+    "representation theory",
+    "Lean 4",
+    "formal verification"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://arxiv.org/abs/2509.11756",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2610.11118v1",
+      "relation": "references",
+      "scheme": "url"
+    }
+  ]
+}
