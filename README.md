@@ -1,5 +1,7 @@
 # Iterated Binary Fusion Equals Direct $`m`$-Fold Fusion in the Enlarged Periodic Temperley–Lieb Algebra (`ORB-PHYS-71`)
 
+[![Verify Lean 4](https://github.com/sntntHb/eptl-mfold-fusion-lean4/actions/workflows/verify.yml/badge.svg)](https://github.com/sntntHb/eptl-mfold-fusion-lean4/actions/workflows/verify.yml)
+
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24711430.svg)](https://doi.org/10.5281/zenodo.24711430)
 [![Unsolved Science PR #3366](https://img.shields.io/badge/unsolved--science-PR%20%233366-blue)](https://github.com/Okidoki9903/unsolved-science/pull/3366)
 
